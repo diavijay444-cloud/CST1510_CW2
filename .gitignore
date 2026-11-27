@@ -7,3 +7,4 @@ Thumbs.db
 *.sqlite
 *.db
 .ipynb_checkpoints/
+DATA/users.txt
