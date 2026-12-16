@@ -1,0 +1,8 @@
+pykernel
+streamlit
+bcrypt
+pandas
+matplotlib
+requests
+groq
+pytest
